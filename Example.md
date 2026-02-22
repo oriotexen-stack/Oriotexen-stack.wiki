@@ -1,2 +1,4 @@
 
-G
+* [[Home]]
+* [[Projects|example]]
+* [[Writing|example]]
