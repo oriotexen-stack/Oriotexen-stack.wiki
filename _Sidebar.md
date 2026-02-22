@@ -1,4 +1,7 @@
 
-* [[Home|Home]]
+* [[Home|Home]]                      
+* [[Home]]
 * [[Projects|example]]
-* [[Writing|Your-Page-Name]]
+* [[Writing|example]]
+* [[Projects|example]]
+* [[Writing|Your-Page-Name]] 
